@@ -1,0 +1,69 @@
+[HNONWRA027N]
+units = "Millions of Dollars"
+frequency = "Annual, End of Period"
+description = "Households and Nonprofit Organizations; Net Worth, Level"
+source = "Financial Accounts, FL152090005.A, B.101 line 40"
+start = '1947-01-01'
+
+[ROWNETA027N]
+units = "Millions of Dollars"
+frequency = "Annual, End of Period"
+description = "Rest of the World; Net Worth (IMA), Level"
+source = "Financial Accounts, FL262090095.A, S.9.a line 153"
+start = '1947-01-01'
+
+[BOGZ1FL885019865A]
+units = "Millions of Dollars"
+frequency = "Annual, End of Period"
+description = 'Net Stocks of Fixed Assets, current cost, total'
+source = 'Financial Accounts, FL885019865.A, L.4.s line 8'
+start = '1947-01-01'
+
+[BOGZ1FL315015005A]
+units = "Millions of Dollars"
+frequency = "Annual, End of Period"
+description = 'Net Stocks of Fixed Assets, current cost, federal government'
+source = 'Financial Accounts, FL315015005.A, L.4.s line 12'
+start = '1947-01-01'
+
+[BOGZ1FL215015005A]
+units = "Millions of Dollars"
+frequency = "Annual, End of Period"
+description = 'Net Stocks of Fixed Assets, current cost, state and local governments'
+source = 'Financial Accounts, FL215015005.A, L.4.s line 13'
+start = '1947-01-01'
+
+[FYGFDPUB]
+units = "Billions of Dollars"
+frequency = "Annual, Fiscal Year"
+description = "Gross Federal Debt Held by the Public"
+source = "Council of Economic Advisers, Economic Report of the President"
+start = '1947-01-01'
+
+[FYGFDPUN]
+units = "Millions of Dollars"
+frequency = "Quarterly, End of Period"
+description = "Federal Debt Held by the Public"
+source = "U.S. Department of the Treasury, Treasury Bulletin"
+start = '1970-01-01'
+
+[CPIAUCSL]
+units = "Index"
+frequency = "Monthly"
+description = "Consumer Price Index for All Urban Consumers: All Items"
+source = "U.S. Bureau of Labor Statistics, Consumer Price Index"
+start = '1947-01-01'
+
+[GS5]
+units = "Percent"
+frequency = 'Monthly'
+description = "Market Yield on U.S. Treasury Securities at 5-Year Constant Maturity"
+source = "Board of Governors of the Federal Reserve System, H.15 Selected Interest Rates"
+start = '1953-04-01'
+
+[TB3MS]
+units = "Percent"
+frequency = 'Monthly'
+description = '3-Month Treasury Bill Secondary Market Rate, Discount Basis'
+source = "Board of Governors of the Federal Reserve System, H.15 Selected Interest Rates"
+start = '1950-01-01'

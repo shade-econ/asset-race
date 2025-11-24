@@ -1,0 +1,71 @@
+{
+  "nipa.1.1.5": {
+    "table": "NIPA 1.1.5-A: Gross Domestic Product",
+    "lines": {
+      "1": "Gross domestic product",
+      "2": "Personal consumption expenditures"
+    }
+  },
+  "nipa.1.10": {
+    "table": "NIPA 1.10-A: Gross Domestic Income by Type of Income",
+    "lines": {
+      "1": "Gross domestic income",
+      "2": "Compensation of employees, paid",
+      "7": "Taxes on production and imports",
+      "8": "Less: Subsidies\\1\\",
+      "21": "Consumption of fixed capital",
+      "22": "Private",
+      "23": "Government",
+      "24": "Statistical discrepancy"
+    }
+  },
+  "nipa.1.12": {
+    "table": "NIPA 1.12-A: National Income by Type of Income",
+    "lines": {
+      "21": "Business current transfer payments (net)"
+    }
+  },
+  "nipa.1.13": {
+    "table": "NIPA 1.13-A: National Income by Sector, Legal Form of Organization, and Type of Income",
+    "lines": {
+      "4": "Compensation of employees",
+      "7": "Corporate profits with IVA and CCAdj",
+      "8": "Net interest and miscellaneous payments",
+      "10": "Noncorporate business",
+      "17": "Taxes on production and imports less subsidies plus business current transfer payments\\1\\",
+      "43": "Compensation of employees",
+      "46": "Rental income of persons with CCAdj",
+      "47": "Net interest",
+      "50": "Compensation of employees",
+      "53": "Rental income of persons",
+      "54": "Net interest",
+      "57": "Compensation of employees"
+    }
+  },
+  "nipa.1.14": {
+    "table": "NIPA 1.14-A: Gross Value Added of Domestic Corporate Business in Current Dollars and Gross Value Added of Nonfinancial Domestic Corporate Business in Current and Chained Dollars",
+    "lines": {
+      "10": "Business current transfer payments (net)"
+    }
+  },
+  "nipa.3.2": {
+    "table": "NIPA 3.2-A: Federal Government Current Receipts and Expenditures",
+    "lines": {
+      "14": "Interest receipts\\4\\",
+      "33": "Interest payments\\4\\",
+      "40": "Total receipts",
+      "43": "Total expenditures",
+      "44": "Current expenditures",
+      "45": "Gross government investment",
+      "46": "Capital transfer payments",
+      "47": "Net purchases of nonproduced assets",
+      "48": "Less: Consumption of fixed capital"
+    }
+  },
+  "fa.2.1": {
+    "table": "FA 2.1-A: Current-Cost Net Stock of Private Fixed Assets, Equipment, Structures, and Intellectual Property Products by Type",
+    "lines": {
+      "1": "Private fixed assets"
+    }
+  }
+}
